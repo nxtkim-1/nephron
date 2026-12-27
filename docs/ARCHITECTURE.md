@@ -31,9 +31,3 @@ A hidden simulator (src/lib/simulator.ts) plays the real treatment unit across a
 
 - Choice: three cartridges in series (Carbon 1, Carbon 2, Polish); when Carbon 1 nears exhaustion a lead-lag swap removes it, shifts Carbon 2 to 1 and Polish to 2, and adds a fresh Polish. The what-if page scores this twin-guided schedule against a fixed single annual swap on the same simulated season (src/server/api/routers/whatif.ts, /whatif page).
 - Why: the swap policy is the agronomic payoff of the twin, so it is a page, not a footnote.
-
-## Interview questions this doc should let the owner answer
-
-- The lab sample is two days old when it arrives. What state does the correction compare against, and why?
-- The hidden plant fouls 30% faster than the twin believes. What keeps the twin from noticing directly?
-- Why move estimates halfway instead of all the way to what the sample implies?
